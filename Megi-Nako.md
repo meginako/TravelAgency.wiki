@@ -8,8 +8,10 @@ Firstly we decided on the roles of the system:
 * Admin
 
 Then we decided on the technologies used:
+
 --FrontEnd
 * HTML/CSS/Javascript (+frameworks)
+
 -- BackEnd
 * PHP
 
