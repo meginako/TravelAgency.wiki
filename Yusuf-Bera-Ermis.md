@@ -1,3 +1,16 @@
+# Week 2
+
+In the second meeting that was held in the premises of Epoka we discussed the roles for each member. After discussing with the other members about our strong points I was assigned the following roles:
+
+Website Design:
+
+How the website is going to look and is it aesthetically pleasing to the eye and does it make the users want to use it.
+
+Responsible for Frontend:
+Adobe Xd for sketching the web page.
+Using HTML, JavaScript and CSS to bring concepts to life
+Optimizing the user experience
+
 # Week 1
 
 Our first meeting was held in the premises of Epoka University.
@@ -11,15 +24,3 @@ Our first meeting was held in the premises of Epoka University.
 * We discussed about the kind of roles that we would use in the project and came to the conclusion of using 3 
   main roles: Admin, Agency, Customer
 
-# Week 2
-
-In the second meeting that was held in the premises of Epoka we discussed the roles for each member. After discussing with the other members about our strong points I was assigned the following roles:
-
-Website Design:
-
-How the website is going to look and is it aesthetically pleasing to the eye and does it make the users want to use it.
-
-Responsible for Frontend:
-Adobe Xd for sketching the web page.
-Using HTML, JavaScript and CSS to bring concepts to life
-Optimizing the user experience
