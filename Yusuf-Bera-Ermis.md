@@ -11,6 +11,7 @@ Adobe Xd for sketching the web page.
 Using HTML, JavaScript and CSS to bring concepts to life
 Optimizing the user experience
 
+***
 # Week 1
 
 Our first meeting was held in the premises of Epoka University.
