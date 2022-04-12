@@ -22,8 +22,8 @@ Database technologies:
 We continued to create the general architecture of the project. 
 We determined the general features of the project. These features are:
 
-1- Post offers
-2- Profile pages
-3- See the reviews from customers
-4- Adding new feature into user page
-5- Searching system
+1. Post offers
+2. Profile pages
+3. See the reviews from customers
+4. Adding new feature into user page
+5. Searching system
