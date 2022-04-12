@@ -1,4 +1,34 @@
 # Week 2
+In the second week meeting we discussed about our main topic. We divided the work, so me and Endi had to do a research on one of the user roles : Agency. I focused my research part on internet resources to better understand the significance, responsibilities and functionalities of this user role.
+So our user role 'Agency' will be able to:
+ -Create an account on their behalf;
+ -Share and advertise their business;
+ -Post different offers/occasions/discounts;
+ -Communicate with clients, by means of clients’ contact information available;
+ -Be able to see clients’ reviews.
+
+Also on my research i fond some advantages and disadvantages about Travel Agency working online.
+ Advantages:
+ -Accessible 24/7
+ -Reduces your workload
+ -Allows you to offer add-ons
+ -Provides you with important analytics and insights
+ -Don’t pay abusive commissions
+ -Collect online payments
+ -Gives you a clear overview
+ Disadvantages:
+ -It needs internet access
+ -You don’t have direct contact with your customers
+ -You might face technical issues
+ -A fast growth can be challenging
+ -Not every online booking software might be the right one
+
+We will take advantage of the issues that are experienced by these agencies, in order to better develop our platform.
+Here are the links of some websites that we were based on our research:
+1) https://www.orioly.com/online-booking-advantages-disadvantages/
+2) https://www.rezgo.com/blog/advantages-and-disadvantages-of-online-travel-agencies-otas/
+3) https://www.nibusinessinfo.co.uk/content/advantages-and-disadvantages-online-travel-agents  ,etc.
+
 
 # Week 1
 In our first meeting we decided the topic of our project which is "Travel Agency Management System".
