@@ -16,3 +16,6 @@ Back-end technologies:
 
 Database technologies:
 1. Mysql
+
+# Week 2
+.
