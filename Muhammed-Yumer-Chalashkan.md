@@ -9,6 +9,8 @@ We determined the general features of the project. These features are:
 4. Adding new feature into user page
 5. Searching system
 
+***
+
 # Week 1
 We discussed the general outlines of the project and how it should be. We have reached a consensus on the requirements of the project.
 
