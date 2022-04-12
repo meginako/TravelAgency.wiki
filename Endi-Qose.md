@@ -9,16 +9,16 @@ In general, agencies in our platform would be able to:
 * Communicate with clients, by means of clients’ contact information available;
 * Be able to see clients’ reviews.
 
-These are only some of the general features, agencies in our project will have, because by time we will add specific features to personalize our work further.
+These are only some of the general features, that agencies in our project will have, because by time we will add specific features to further personalize our work.
 In my research, I also included problems and issues that agencies had with their platforms, such as:
 * Poor user experience;
 * Non-responsive components;
 * High prices for subscription;
 * Filtering not working properly.
 
-We will take advantage of the issues that are experienced by these companies in order to better develop our platform.
+We will take advantage of the issues that are experienced by these agencies, in order to better develop our platform.
 
-Surveyed companies: “Igland Agency”, “Duni Agency”, “Ilirian Travel”, “StarLines”, “Herdi Travel”, “Gersa Travel”, “Megi Travel”, “Magic Lines Agency”, “Engin Travel”, “Sara.Xh Travel” and “Dea&Sara Travel”.
+Surveyed agencies: “Igland Agency”, “Duni Agency”, “Ilirian Travel”, “StarLines”, “Herdi Travel”, “Gersa Travel”, “Megi Travel”, “Magic Lines Agency”, “Engin Travel”, “Sara.Xh Travel” and “Dea&Sara Travel”.
 
 # Week 1
 This was the **first meeting** of our group. We introduced ourselves and had a little explanation about our backgrounds. 
