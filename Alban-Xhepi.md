@@ -8,7 +8,7 @@ So our user role 'Agency' will be able to:
  * Be able to see clients’ reviews.
 
 Also on my research i fond some advantages and disadvantages about Travel Agency working online.
- Advantages:
+ > Advantages:
  * Accessible 24/7
  * Reduces your workload
  * Allows you to offer add-ons
@@ -16,7 +16,7 @@ Also on my research i fond some advantages and disadvantages about Travel Agency
  * Don’t pay abusive commissions
  * Collect online payments
  * Gives you a clear overview
- Disadvantages:
+ > Disadvantages:
  * It needs internet access
  * You don’t have direct contact with your customers
  * You might face technical issues
