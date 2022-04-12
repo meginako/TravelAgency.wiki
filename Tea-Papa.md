@@ -10,7 +10,7 @@ In the second meeting what was discussed was the roles for each member. After di
   * Optimizing the user experience
   * Fixing bugs and testing for usability
 
-
+***
 
 #  Week 1
  
