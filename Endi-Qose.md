@@ -1,6 +1,6 @@
 # Week2
 In this week's meeting we generally discussed about our project topic, then we had specific topics assigned by the group leader. In my case, I had to do a research about one of the user roles: Agencies.
-I started my research on some real travel agencies, such as mentioned below, to better understand the significance, responsibilities and functionalities of this user role. In general, agencies in our platform would be able to:
+I based my research on some real travel agencies, such as mentioned below, to better understand the significance, responsibilities and functionalities of this user role. In general, agencies in our platform would be able to:
 * Create an account on their behalf;
 * Share and advertise their business;
 * Post different offers/occasions/discounts;
