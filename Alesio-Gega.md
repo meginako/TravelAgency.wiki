@@ -21,10 +21,6 @@ Admin would have the possibility to:
 
 We also discussed the possibility of having a chat system between traveling agencies and the users. 
 
-We decided the name for our group, “WhereTo”. 
-
-I also got assigned the task for next week which would be starting the creation of activity diagrams.
-
 ***
 
 # Week 1
