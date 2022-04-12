@@ -6,12 +6,14 @@ I started my research on some real travel agencies, such as mentioned below, to 
 * Post different offers/occasions/discounts;
 * Communicate with clients, by means of clients’ contact information available;
 * Be able to see clients’ reviews.
+
 These are only some of the general features, agencies in our project will have, because by time we will add specific features to personalize our work further.
 In my research, I also included the problems and issues that agencies had with their platforms, such as:
 * Poor user experience;
 * Non-responsive components;
 * High prices for subscription;
 * Filtering not working properly.
+
 We will take in advantage the issues that are experienced by these companies in order to better develop our platform.
 
 Surveyed companies: “Igland Agency”, “Duni Agency”, “Ilirian Travel”, “StarLines”, “Herdi Travel”, “Gersa Travel”, “Megi Travel”, “Magic Lines Agency”, “Engin Travel”, “Sara.Xh Travel” and “Dea&Sara Travel”.
