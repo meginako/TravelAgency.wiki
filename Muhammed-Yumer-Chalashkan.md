@@ -1,3 +1,14 @@
+# Week 2
+
+We continued to create the general architecture of the project. 
+We determined the general features of the project. These features are:
+
+1. Post offers
+2. Profile pages
+3. See the reviews from customers
+4. Adding new feature into user page
+5. Searching system
+
 # Week 1
 We discussed the general outlines of the project and how it should be. We have reached a consensus on the requirements of the project.
 
@@ -17,13 +28,3 @@ Back-end technologies:
 Database technologies:
 1. Mysql
 
-# Week 2
-
-We continued to create the general architecture of the project. 
-We determined the general features of the project. These features are:
-
-1. Post offers
-2. Profile pages
-3. See the reviews from customers
-4. Adding new feature into user page
-5. Searching system
