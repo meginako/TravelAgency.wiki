@@ -8,7 +8,7 @@ I based my research on some real travel agencies, such as mentioned below, to be
 * Be able to see clients’ reviews.
 
 These are only some of the general features, agencies in our project will have, because by time we will add specific features to personalize our work further.
-In my research, I also included the problems and issues that agencies had with their platforms, such as:
+In my research, I also included problems and issues that agencies had with their platforms, such as:
 * Poor user experience;
 * Non-responsive components;
 * High prices for subscription;
