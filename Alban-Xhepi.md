@@ -1,6 +1,6 @@
 # Week 2
 In the second week meeting we discussed about our main topic. We divided the work, so me and Endi had to do a research on one of the user roles : Agency. I focused my research part on internet resources to better understand the significance, responsibilities and functionalities of this user role.
-So our user role 'Agency' will be able to:
+> So our user role 'Agency' will be able to:
  * Create an account on their behalf;
  * Share and advertise their business;
  * Post different offers/occasions/discounts;
