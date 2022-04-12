@@ -20,6 +20,8 @@ We will take advantage of the issues that are experienced by these agencies, in 
 
 Surveyed agencies: “Igland Agency”, “Duni Agency”, “Ilirian Travel”, “StarLines”, “Herdi Travel”, “Gersa Travel”, “Megi Travel”, “Magic Lines Agency”, “Engin Travel”, “Sara.Xh Travel” and “Dea&Sara Travel”.
 
+***
+
 # Week 1
 This was the **first meeting** of our group. We introduced ourselves and had a little explanation about our backgrounds. 
 * We procceded to talk about **project ideas**, agreeing to develop a **Traveling Agency Management System**.
