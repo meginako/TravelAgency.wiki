@@ -1,3 +1,17 @@
+#  Week 2
+In the second meeting what was discussed was the roles for each member. After discussing with the other members about our strong points I was assigned the following roles:
+* Client Representative:
+  * Discuss with the client features they would like to include in the software
+  * Get feedback from the client
+  * Resolving customer complaints and organizing meetings with the client
+
+* Responsible for Frontend:
+  * Using HTML, JavaScript and CSS to bring concepts to life
+  * Optimizing the user experience
+  * Fixing bugs and testing for usability
+
+
+
 #  Week 1
  
 What was discussed on the first meeting was the topic of the project. The majority of the group decided on doing a Travel Agency Management System. After agreeing to the topic we decided on the roles of the system:  
