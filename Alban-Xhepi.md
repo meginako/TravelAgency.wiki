@@ -7,7 +7,7 @@ In the second week meeting we discussed about our main topic. We divided the wor
  * Communicate with clients, by means of clients’ contact information available;
  * Be able to see clients’ reviews.
 
-Also on my research i fond some advantages and disadvantages about Travel Agency working online.
+Also on my research I found some advantages and disadvantages about Travel Agencies working online.
  > Advantages:
  * Accessible 24/7
  * Reduces your workload
@@ -23,7 +23,7 @@ Also on my research i fond some advantages and disadvantages about Travel Agency
  * A fast growth can be challenging
  * Not every online booking software might be the right one
 
-We will take advantage of the issues that are experienced by these agencies, in order to better develop our platform.
+We will take in consideration the advantages and disadvantages mentioned above, in order to better develop our platform.
 Here are the links of some websites that we were based on our research:
 1) https://www.orioly.com/online-booking-advantages-disadvantages/
 2) https://www.rezgo.com/blog/advantages-and-disadvantages-of-online-travel-agencies-otas/
