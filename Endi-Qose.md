@@ -5,9 +5,9 @@ For the modeling of the ERDs and RSs, we used an online editor called **ERD+** (
 
 The relations between each entity were needed to later design the relational schemas, which would even more important for the concept of our database implementation. 
 
+After we successfully finished a prototype ERD (meaning that this was not the complete design), we started modeling the diagram for the relational schema. This diagram would have one table for each entity in the ERD diagram, and the relations between entities would be equivalent to the creations of the foreign keys for some of the tables, to indicate that specific relation.
 
-
-After that was done, we submitted our work to the group leader, to later upload it into our repository on GitHub.
+After we were done with our work, we submitted it to the group leader, to later upload it into our repository on GitHub.
 
 
 # Week 2
