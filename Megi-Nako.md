@@ -1,3 +1,7 @@
+# Week 3
+
+***
+
 # Week 2
 
 During this week my job as a leader was mainly to make researches about how every group of users would possibly interact with our platform together with the work pairs we as a group decided to work on. After the researches I made with my group I tried to put together every feature from the views of every group interacting with our platform. More specifically the below features were discussed and put together, firstly by me and then with the whole group in order to make those ideas more perfect.
