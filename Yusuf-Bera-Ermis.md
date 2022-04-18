@@ -1,3 +1,11 @@
+# Week 3
+This week we discussed the positions and what each of us would do.
+Me and Omer got assigned to do the sketches for the platform and how everything should look.
+
+
+
+
+
 # Week 2
 
 In the second meeting that was held in the premises of Epoka we discussed the roles for each member. After discussing with the other members about our strong points I was assigned the following roles:
