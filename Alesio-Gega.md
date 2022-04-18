@@ -1,3 +1,14 @@
+# Week 3
+This week our group came up with another idea, to divide the agency user into two smaller groups of users. Into Marketing Users and Manager users. In our opinion as well as based on researches we expanded further. After this change in the idea of the project, we divided the work for this week.
+
+I was assigned to do the Use Cases Diagram. It consists in identifying the actors and every their interaction. I identified the actors and interactions they might have in the sketches we did in this week's meeting. 
+
+I used draw.io to design the use cases for every actor and the general use case.
+
+I uploaded the files in https://github.com/meginako/TravelAgency/tree/main/Diagrams/Use%20Case
+
+***
+
 # Week 2
 This week our team continued brainstorming with ideas and features that could improve the Traveling Agency MS. Me, Megi and Muhammed focused on how admin and user will interact with the system. After a research, various ideas were thrown but some of those we decided to keep are the following: 
 
