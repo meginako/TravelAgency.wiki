@@ -1,5 +1,5 @@
 # Week 3
-
+The third week of this project for me as a leader was mostly focused on coordinating everyone's work in order for us to have a solid idea of the platform. I helped all the small groups with their tasks especially on clarifying their ideas about details that could come up during the way. For example during the designing of sketches, we worked a lot together with Tea, Yusuf and Muhamed to provide the best view of our platform through sketches. I reviewed the work of Alesio, Tea, Alban and Endi in order to ensure the quality of our work. At the end of this week, we provided the first general idea of how we could make alive our platform. Also I started to work a bit with the functional and non functional requirements of our program.
 ***
 
 # Week 2
