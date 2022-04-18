@@ -1,3 +1,16 @@
+# Week 3
+On the third week of software engineering we were mainly focused on creating the helper sketches and diagrams for the platform. Since we dealt last week with the research and ideas, this week was just to design the platform. Starting from the sketches of the UI/UX, then use case and activity diagrams ending up with database diagrams such as ERD and relational schemas. Below I will write how we organized the work this week:
+* Alban and Endi --> Designing first ideas of the database and working on the db diagrams
+* Tea and Alesio --> Activity Diagrams and Use Case Diagrams
+* Yusuf and Muhamed --> Sketches of the platform 
+* Tea and Megi --> Start of prototype
+
+Even though this were the main responsibilities of each member, there were cases where we needed each other help to clarify furthermore details regarding the platform. For Example during the preparation of sketches me and Tea helped Yusuf and Muhamed to better ideate the UI/UX so it could be more user friendly as well as to better give life to our ideas. 
+
+The first design of the platform is in constant update so even if things might not seem perfect in this phase, they will be later on. 
+
+***
+
 # Week 2
 This week our work was focused mainly on researching how different actors would interact with our platform. This research would help us to enrich the project with "must" features as well as it would bring us a step closer to a successful platform about traveling management. To define: a successful platform for us is a platform based on three pillars:
 1. Functionality
@@ -17,3 +30,4 @@ Everything will be a subject of change since new features might be added during 
 ***
 
 # Week 1
+As the first week of this course as well as our first time working as a team, the most natural thing to do was to basically gather all team member and "break the ice" by knowing each other a little bit better. While doing so, we agreed on the way of communication which is through a WhatsApp group since everyone is more attentive to notifications through this platform. Then we threw some ideas about what we would like to work on this project. The main idea that everyone agreed was to built a management platform. Ideas such as incident management system, books management systems were discussed but the idea which really made us to decide immediately was a Traveling Management Platform. Every member agreed on this idea. Then we had to choose a leader for our group. We all decided for Megi to be the leader. For the next week the researching about this idea should be done.
