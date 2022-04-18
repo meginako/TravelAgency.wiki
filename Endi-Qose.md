@@ -1,5 +1,17 @@
-# Week2
-In this week's meeting we generally discussed about our project's topic, then we had specific topics assigned by the group leader. In my case, I had to do a research, along with Alban, about one of the user roles: Agencies.
+# Week 3
+This week we were given new **assignments** by the group leader, in my case along with Alban, we were going to **design** the **entity relation diagrams** and **relations schemas**, that we will use in the upcoming weeks for the creation and implementation of the **database system** in our platform.
+
+For the modeling of the ERDs and RSs, we used an online editor called **ERD+** ( https://erdplus.com/ ). Recalling the most important features of our platform, such as users, services and logins, we tried to make them as entities and find relations between one another. 
+
+The relations between each entity were needed to later design the relational schemas, which would even more important for the concept of our database implementation. 
+
+After we successfully finished a prototype ERD (meaning that this was not the complete design), we used one of the features that the online editor offered, to transform the ERD into a RS. The output was not desirable, because of the complexity of the entity diagram, so we had to modify the relational schema diagram.
+
+After that was done, we submitted our work to the group leader, to later upload it into our repository on GitHub.
+
+
+# Week 2
+In this week's meeting we generally discussed about our project's topic, then we had specific topics assigned by the group leader. In my case, I had to do a **research**, along with Alban, about one of the user roles: **Agencies**.
 I based my research on some real travel agencies, such as mentioned below, to better understand the significance, responsibilities and functionalities of this user role, while Alban focused his research part on internet resources.
 
 In general, agencies in our platform would be able to:
@@ -9,7 +21,7 @@ In general, agencies in our platform would be able to:
 * Communicate with clients, by means of clients’ contact information available;
 * Be able to see clients’ reviews.
 
-These are only some of the general features, that agencies in our project will have, because by time we will add specific features to further personalize our work.
+These are only some of the **general features**, that agencies in our project will have, because by time we will add specific features to further personalize our work.
 In my research, I also included problems and issues that agencies had with their platforms, such as:
 * Poor user experience;
 * Non-responsive components;
