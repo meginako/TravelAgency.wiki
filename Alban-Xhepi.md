@@ -1,3 +1,10 @@
+# Week 3
+This week we divided the work into groups, Me together with Endi were responsible for designing the entity relation diagrams and relations schemas that we are going to use in the following weeks.
+
+>First we started modeling the ERDs and RSs by using an online software called ERD+  ( https://erdplus.com/ ) The relations between each entity were needed to later design the relational schemas, which would even more important for the concept of our database implementation.
+Then after finishing the prototype of the ERDs we started modeling the diagram for the relation schema. In the end we uploaded it into the gitHub repository.
+
+
 # Week 2
 In the second week meeting we discussed about our main topic. We divided the work, so me and Endi had to do a research on one of the user roles : Agency. I focused my research part on internet resources to better understand the significance, responsibilities and functionalities of this user role.
 > So our user role 'Agency' will be able to:
