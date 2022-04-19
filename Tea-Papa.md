@@ -1,3 +1,12 @@
+# Week 3
+During the third week we were mainly focused on designing the platform. My job for this week was the creation of the **Activity Diagrams**. Activity diagrams are another important behavioural diagram to describe dynamic aspects of the system.
+
+I used miro.com to create all the diagrams.
+
+Another job I was given was the prototype, where I worked together with Megi. The prototype was based on the sketches and all the other diagrams that were created by the other group members. 
+
+The prototype was made using figma.com.
+
 #  Week 2
 In the second meeting what was discussed was the roles for each member. After discussing with the other members about our strong points I was assigned the following roles:
 * Client Representative:
