@@ -1,3 +1,7 @@
+# Week 3
+
+this week we focused on some improvements on ui/ux. We determined the use case tables. I made the sketches of the project in general. Yusuf and I worked on the case scenarious together. This week the project has become more consistent.
+
 # Week 2
 
 We continued to create the general architecture of the project. 
