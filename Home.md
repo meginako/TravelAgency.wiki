@@ -1,3 +1,28 @@
+# Week 4
+
+The fourth week of the project was spent preparing the requirements document for our software and improving the activity diagrams from the previous week. In order to fill the requirements document we had to divide the work to every person regarding the sections of the document. Here is how we performed the division:
+#### Section 1 and 2
+> Megi
+#### Functional Requirements: 
+> Tea --> Client and Platform Admin requirements
+
+> Alesio --> Marketing, Manager and Agency Admin Requirements
+
+#### Non Functional Requirements: 
+> Product Requirements --> Megi
+
+> Organizational Requirements --> Endi
+
+> External Requirements --> Alban
+
+### Use cases
+> Client, Agency Admin, Platform Admin --> Yusuf
+
+> Marketing and Manager Users --> Muhamed 
+
+Since we had to fix the activity diagrams, Tea took the responsibility to recreate them to better describe the idea of our software.
+
+***
 # Week 3
 On the third week of software engineering we were mainly focused on creating the helper sketches and diagrams for the platform. Since we dealt last week with the research and ideas, this week was just to design the platform. Starting from the sketches of the UI/UX, then use case and activity diagrams ending up with database diagrams such as ERD and relational schemas. Below I will write how we organized the work this week:
 * Alban and Endi --> Designing first ideas of the database and working on the db diagrams
