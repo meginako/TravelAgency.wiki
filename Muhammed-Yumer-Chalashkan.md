@@ -1,10 +1,12 @@
+***
 # Week 4
 
 On this fourth week, I was assigned to work with Yusuf on use case tables. We divided our work based on user groups and I made the use cases for marketing and manager users. In order to do this, I was based on use case diagrams our team had previously made and then filled the use case tables for the roles of users I was assigned. I described each use case and what would specifically happen before and after each scenario. Then I delivered my work to Megi so she could join those use cases to the first draft of requirements document.
-
+***
 # Week 3
 
 This week we focused on some improvements on ui/ux. I made the sketches of the project in general together with Yusuf and Megi. I was mainly focused on marketing and manager users pages. Together with other team members we discussed about how to represent the functionalities we have thought about for those users in the best form and then I continued with sketching those ideas in the best form I could think of. Yusuf and Megi suggested the overall design of user pages/dashboards and I sketched them according to this form.
+***
 # Week 2
 
 We continued to create the general architecture of the project. 
