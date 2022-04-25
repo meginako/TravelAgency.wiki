@@ -1,24 +1,22 @@
 # Week 4
 
 The fourth week of the project was spent preparing the requirements document for our software and improving the activity diagrams from the previous week. In order to fill the requirements document we had to divide the work to every person regarding the sections of the document. Here is how we performed the division:
-#### Section 1 and 2
-> Megi
-#### Functional Requirements: 
-> Tea --> Client and Platform Admin requirements
 
-> Alesio --> Marketing, Manager and Agency Admin Requirements
+`Section 1 and 2`
+* Megi
 
-#### Non Functional Requirements: 
-> Product Requirements --> Megi
+`Functional Requirements:`
+* Tea --> Client and Platform Admin requirements
+* Alesio --> Marketing, Manager and Agency Admin Requirements
 
-> Organizational Requirements --> Endi
+`Non Functional Requirements:` 
+* Product Requirements --> Megi
+* Organizational Requirements --> Endi
+* External Requirements --> Alban
 
-> External Requirements --> Alban
-
-### Use cases
-> Client, Agency Admin, Platform Admin --> Yusuf
-
-> Marketing and Manager Users --> Muhamed 
+`Use cases:`
+* Client, Agency Admin, Platform Admin --> Yusuf
+* Marketing and Manager Users --> Muhamed 
 
 Since we had to fix the activity diagrams, Tea took the responsibility to recreate them to better describe the idea of our software.
 
