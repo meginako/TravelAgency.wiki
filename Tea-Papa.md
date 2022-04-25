@@ -1,3 +1,12 @@
+# Week 4
+This week we had to work on Functional and Non Functional Requirements as well as Use Cases.
+
+I was assigned Functional Requirements where I had to work with Alesio. We decided to divide the work between us. I worked on the User Functional Requirements as well as the Admin Functional Requirements. Alesio on the other hand worked on the Agency Functional Requirements.
+
+The Functional Requirements were based on the Use Cases posted on the GitHub page, as well as the template given to us by professor Ari.
+
+ 
+
 # Week 3
 During the third week we were mainly focused on designing the platform. My job for this week was the creation of the **Activity Diagrams**. Activity diagrams are another important behavioural diagram to describe dynamic aspects of the system.
 
