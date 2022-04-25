@@ -1,3 +1,8 @@
+# Week 4
+This week our group decided to work on Functional Requirements, Non Functional Requirements and Use Case Table.
+
+Me and Muhamed Ymer Caliskan were assigned to do the use case tables for our program. We made 33 use case tables for all the operations inside the program. We did the use case tables from functional requirements.
+
 # Week 3
 This week we discussed the positions and what each of us would do.
 Me and Omer got assigned to do the sketches for the platform and how everything should look. We did the sketches and constantly discussed with other team members regarding details of the project. My work was mainly focused on sketching client and agency admin pages. 
