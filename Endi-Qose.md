@@ -9,6 +9,7 @@ After we successfully finished a prototype ERD (meaning that this was not the co
 
 After we were done with our work, we submitted it to the group leader, to later upload it into our repository on GitHub.
 
+***
 
 # Week 2
 In this week's meeting we generally discussed about our project's topic, then we had specific topics assigned by the group leader. In my case, I had to do a **research**, along with Alban, about one of the user roles: **Agencies**.
