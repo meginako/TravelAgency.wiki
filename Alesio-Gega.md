@@ -1,3 +1,14 @@
+# Week 4
+This week our group decided to work on Functional Requirements, Non Functional Requirements and Use Case Table.
+
+Tea and I were assigned to do the Functional Requirements of our Traveling Agency Management System. To simplify our work, we decided to divide it. I took the Agency Functional Requirements, meanwhile Tea did the User and the Client Functional Requirements.
+
+We worked on the template for the requirements that professor Ari sent to us.
+
+Our work can be found on https://github.com/meginako/TravelAgency/tree/main/Requirements
+
+***
+
 # Week 3
 This week our group came up with another idea, to divide the agency user into two smaller groups of users. Into Marketing Users and Manager users. In our opinion as well as based on researches we expanded further. After this change in the idea of the project, we divided the work for this week.
 
