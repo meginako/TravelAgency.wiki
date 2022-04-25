@@ -4,7 +4,7 @@ Me and Omer got assigned to do the sketches for the platform and how everything 
 I suggested for the overall UI/UX to have a navigation page on the right of the screen while the other part (remaining 2/3 of the screen) would be the different pages a user might access. Other group member agreed on my proposal so we kept this idea and moved forward designing other pages based on this idea.
 
 
-
+***
 
 # Week 2
 
