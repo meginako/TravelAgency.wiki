@@ -18,7 +18,10 @@ The fourth week of the project was spent preparing the requirements document for
 * Client, Agency Admin, Platform Admin --> Yusuf
 * Marketing and Manager Users --> Muhamed 
 
-Since we had to fix the activity diagrams, Tea took the responsibility to recreate them to better describe the idea of our software.
+When everyone finished their work, they had to delivered it to the leader so I could join them to the first draft of requirements of our software. 
+
+Since we had to fix the activity diagrams, Tea took the responsibility to recreate them to better describe the idea of our software. Then she uploaded them directly to our github repository.
+
 
 ***
 # Week 3
