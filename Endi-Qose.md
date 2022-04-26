@@ -1,3 +1,17 @@
+# Week 4
+This week we discussed about the **requirements** and use cases of our software. The group leader assigned each of us his/her job for this week, after briefly explaining the importance of the use cases, functional and non-functional requirements of our project.
+
+I had to list the **organizational requirements** of our project, which are part of the non-functional requirements. 
+
+I had to divide the organizational requirements into: 
+* **Environmental requirements**: who will use our software, the physical environment or place where our software will be used, by what means it will be used and whether it will need electric power or internet supply.
+* **Operational requirements**: what actions can be taken by each user in our software, whether its view only, or CRUD operations; and by which user these operations can be accessed.
+* **Development requirements**: which technologies will be used to develop our software in both client and server side.
+
+With the complete list of these requirements, we will have a clearer view of what we expect from our future project. 
+
+After I finished writing the report in MS Word 2019, I sent it to the group leader through her email address.
+
 # Week 3
 This week we were given new **assignments** by the group leader, in my case along with Alban, we were going to **design** the **entity relation diagrams** and **relations schemas**, that we will use in the upcoming weeks for the creation and implementation of the **database system** in our platform.
 
