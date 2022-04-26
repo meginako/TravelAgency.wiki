@@ -1,3 +1,14 @@
+# Week 4
+This week I had to fill the Non Functional Requirements together with Endi and Megi. My part was to fill the external requirements.
+* Regulatory Requirements
+
+* Ethical Requirements
+
+* Legislative Requirements
+   1. Accounting Requirements
+   2. Security Requirements
+
+
 # Week 3
 This week we divided the work into groups, Me together with Endi were responsible for designing the entity relation diagrams and relations schemas that we are going to use in the following weeks.
 
