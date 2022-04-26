@@ -1,12 +1,18 @@
 # Week 4
 This week I had to fill the Non Functional Requirements together with Endi and Megi. My part was to fill the external requirements.
 * Regulatory Requirements
+   Privacy policy
+   Copyrighted Software protection
 
 * Ethical Requirements
 
 * Legislative Requirements
+Our system will first and foremost comply with the laws of Albania and standards and regulations
+applied by law enforcement agencies of the Albanian government.
    1. Accounting Requirements
    2. Security Requirements
+
+In the end we uploaded it into the gitHub repository.
 
 
 # Week 3
