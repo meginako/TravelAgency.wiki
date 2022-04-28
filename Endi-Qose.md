@@ -1,3 +1,18 @@
+# Week 5
+This week we had a brief resume of what we had done so far in our project. We listed some weak points and discussed how to improve them in the upcoming meetings. 
+
+After that, the group leader divided new tasks to each one. In my case, I had to construct the state machine diagrams for each agency user, such that:
+* Marketing users; 
+* Managers; 
+* Admin of the agency.
+
+To design the diagrams, I used an online editor called drawio at https://app.diagrams.net/. For each state I defined the entry, do-es and exits, each referring to an operation done by the user.
+
+To design the diagrams, I was based on the sketches, prototypes, use cases and requirements of our software.
+
+After I successfully designed the prototypes, I sent them to the group leader via email, inside a .zip file, as .jpg and .png format.
+
+
 # Week 4
 This week we discussed about the **requirements** and use cases of our software. The group leader assigned each of us his/her job for this week, after briefly explaining the importance of the use cases, functional and non-functional requirements of our project.
 
