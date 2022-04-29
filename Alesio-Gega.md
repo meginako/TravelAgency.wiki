@@ -1,3 +1,14 @@
+# Week 5
+This week our group decided to work on State Diagrams, Swim Lanes Diagrams and developing further the Prototype.
+
+Alban, Endi and I were assigned to do the State Diagrams of our Traveling Agency Management System. To simplify our work, we decided to divide it. I took the State Diagrams of the user, meanwhile Alban and Endi did the Angecty and the Admin State Diagrams.
+
+To design the diagrams, I used an draw.io. For each state I defined the entry, do-es and exits, each referring to an operation done by the user.
+
+Our work can be found on https://github.com/meginako/TravelAgency/tree/main/Diagrams/State%20Diagrams
+
+***
+
 # Week 4
 This week our group decided to work on Functional Requirements, Non Functional Requirements and Use Case Table.
 
