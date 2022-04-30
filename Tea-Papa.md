@@ -1,3 +1,15 @@
+# Week 5
+This week we had to work for the state diagrams, swimlane diagrams and the prototype. After discussing with each other we divided the workload.
+
+My job was to work with the prototype together with Megi. For the prototype we used figma. It consists of the main page were the user, the agencies and the admin can login or register. 
+
+When the user logs in he is presented with the feed where they can see the posts posted by the agencies. On the other hand after the agency registers they are shown the post feed where they can post new offers and posts as well as see existing posts.
+
+Everything about the prototype was discussed with the other members.
+
+I also made some changes in the activity diagrams posted the weeks before to make them more accurate.
+
+
 # Week 4
 This week we had to work on Functional and Non Functional Requirements as well as Use Cases.
 
@@ -16,6 +28,7 @@ Another job I was given was the prototype, where I worked together with Megi. Th
 
 For the prototype figma.com was used.
 ***
+
 #  Week 2
 In the second meeting what was discussed was the roles for each member. After discussing with the other members about our strong points I was assigned the following roles:
 * Client Representative:
