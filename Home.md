@@ -1,3 +1,22 @@
+# Week 5
+During this fifth week of the software project, our group made the predicted progress into three main topics:
+
+`Prototype`
+
+Tea and Megi needed to finish the prototype for all type of users. This would also visualize better the project for users and also us engineers. The flow of every actor was visualized by finishing this prototype and checked with the activity diagrams if everything did align. Me and Tea worked together for this task because FIGMA provided the editing by many users at the same time. Megi created mostly the UI/UX of every page, while Tea took care of the flow of program. 
+
+`State Diagrams`
+
+Alban, Alesio and Endi were responsible to finish all state diagrams for every user. Endi was responsible to design the state diagrams of agency admin, marketing user and manager user. Alban was responsible for platform admin state diagrams. Alesio was responsible to design the client state diagram.
+
+`Swim lane Diagrams`
+
+Yusuf and Omer were responsible to design the swim lane diagrams based on activity diagrams. They divided the work together and made it possible to provide us a good view of those diagrams.
+
+We agreed that for the next week we had to finish DFD lvl0 and lvl1, sequence diagrams and class diagrams as well as enhance the activity diagrams.
+
+***
+
 # Week 4
 
 The fourth week of the project was spent preparing the requirements document for our software and improving the activity diagrams from the previous week. In order to fill the requirements document we had to divide the work to every person regarding the sections of the document. Here is how we performed the division:
