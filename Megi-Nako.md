@@ -1,3 +1,12 @@
+# Week 5
+On this fifth week, as a leader, I firstly divided the work among group members. How the work is divided, can be found on the wiki home page of week 5.
+My individual work this week was to work together with Tea on the prototype of the project. I mostly design the UI/UX of every user interface with FIGMA according to the sketches that were approved by all team members on the previous weeks. This time I decided for the colors and functionalities. This design acted as a visualization of our work and as an explanation for every diagram in the users eyes. 
+
+After finishing the prototype, me and Tea presented it to other group member and they added their opinions on our work. Overall they all liked it and did  not add many things to this design. 
+
+Then I reviewed everyone's diagrams and made my comments on their work and what they had to change or to continue on the path that they had started. After finishing and uploading everything on GitHub, I took care to divide the work for the next week. 
+
+***
 # Week 4
 This week as the leader of the group I firstly divided the work among all members and how the work is divided is found on the home page of wikis for week 4. Then I continued with my individual task which was to fill the section 1, 2 and product requirements at the document professor Ari shared with us. Two first section of the document are more general but yet very important to the project since they both state the overall idea of the software which should be as clear as possible in order to represent the idea in the most decent way. 
 
