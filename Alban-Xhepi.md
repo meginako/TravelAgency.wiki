@@ -1,3 +1,14 @@
+# Week 5
+This week as a group we had to work on the prototype, State Diagrams and Swim Lanes Diagrams.
+
+I had to work with the State Diagrams together with Alesio and Endi.
+
+My job was to create the state diagram of the admin of the System. For creating the state diagrams I used a web software called draw.io.
+For each state I defined the entry, do-es and exits, each referring to an operation done by the user.
+After finishing it we uploaded our work on github.
+
+
+
 # Week 4
 This week I had to fill the Non Functional Requirements together with Endi and Megi. My part was to fill the external requirements.
 * Regulatory Requirements
