@@ -1,4 +1,8 @@
 ***
+# Week 5
+
+This week we worked with yusuf on swimlane diagrams. We drew the swimlane diagram of the whole system and drew it one by one. I have completed the manager, registerar and administration sections in admin. The client/agency part is also linked to the admin part. I made certain connections. Then, together with Yusuf, we did research to see if there was anything we could optimize on swimlane diagrams.
+***
 # Week 4
 
 On this fourth week, I was assigned to work with Yusuf on use case tables. We divided our work based on user groups and I made the use cases for marketing and manager users. In order to do this, I was based on use case diagrams our team had previously made and then filled the use case tables for the roles of users I was assigned. I described each use case and what would specifically happen before and after each scenario. Then I delivered my work to Megi so she could join those use cases to the first draft of requirements document.
