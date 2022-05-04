@@ -1,3 +1,8 @@
+# Week 6
+During this sixth week the main goal for me as a leader was to make sure every group member understood the assigned task (task assignation can be found on week 6 of home wikis). I kept a continuous communication with others and how their tasks were going. My individual work for this week was to enhance the activity diagrams that other team members had prepared so they would be more full and complete. I performed some divisions on them like simplifying an activity diagram by creating one or more. This helped the whole team to design everything based on activity diagrams in a clearer way. I created the GitHub repositories for other team members to upload their work.
+
+The plan I proposed for the weeks after midterm is that it would be great if we would focus mostly on coding part and leave only two people to work on needed documentation. Alban, Alesio and Endi would focus on backend, Tea and I would focus on front end and Yusuf with Omer would be responsible for the rest of documentation.
+***
 # Week 5
 On this fifth week, as a leader, I firstly divided the work among group members. How the work is divided, can be found on the wiki home page of week 5.
 My individual work this week was to work together with Tea on the prototype of the project. I mostly design the UI/UX of every user interface with FIGMA according to the sketches that were approved by all team members on the previous weeks. This time I decided for the colors and functionalities. This design acted as a visualization of our work and as an explanation for every diagram in the users eyes. 
