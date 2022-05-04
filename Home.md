@@ -1,3 +1,28 @@
+# Week 6
+This sixth week of the project was spent mostly working on three types of diagrams such as:
+* DFD (level 0 and level 1)
+* Sequence Diagrams
+* Class Diagram (First Draft)
+
+The work was distributed among members in this way:
+
+`DFD`
+
+Alban and Alesio divided their work on DFDs where both presented an unique way of designing those type of diagrams. Alban tried to simplify the DFDs for the repeated actions such as CRUD while Alesio took the approach of stating everything as it is in the diagrams. 
+
+`Sequence Diagrams`
+
+Endi worked on the sequence diagrams and to make the diagrams as clear as possible he used referencing which would make it possible to explain in details without complicated the picture more than it should.
+
+`Class Diagram`
+
+Tea worked on the class diagram. This is the first draft of this diagram since it will be updated while we will code in the following weeks. The first draft is very crucial because it is like a preplan while codding so we know beforehand what we need to work on. Having a clear idea on what you are going to do is the best way to start working on something.
+
+Yusuf and Muhamed were assign just to take a look on activity diagrams and swim lanes if they needed any improvements. They stated what it could possibly be enhanced and I (Megi) made the improvments.
+
+
+***
+
 # Week 5
 During this fifth week of the software project, our group made the predicted progress into three main topics:
 
