@@ -1,3 +1,17 @@
+# Week 6
+As we are approaching to building the website, we still have some **diagrams** to design. This week the group leader collaboratively assigned new tasks for everyone. I had to design **sequence diagrams** for every user role in the platform, such as:
+* Admin of the system; 
+* Admin of the agency; 
+* Manager of the agency; 
+* Marketing employees; 
+* Clients. 
+
+I designed sequence diagrams to show how **operations** in the platform are carried out. To simplify the view of each diagram, I thought of using **referenced** diagrams, so that would indicate the progress of an operation inside another operation. 
+
+To design the diagrams, I used an **online editor** called draw.io at https://app.diagrams.net/ . 
+
+After I designed each diagram, I created a new folder in our group’s repository on GitHub, and **uploaded** them in that folder, as .jpg format.
+
 # Week 5
 This week we had a brief resume of what we had done so far in our project. We listed some weak points and discussed how to improve them in the upcoming meetings. 
 
