@@ -2,8 +2,8 @@
 This week as a group we had to work on the DFD's Sequence diagrams and class diagrams.
 
 I had to work with the DFD's together with alesio.
-My job was to create the Admin's and the client's DFD's.
-I used the smartdraw web software for creating the DFD's. After finishing the DFD's we uploaded them into the github.
+My job was to create the Admin's and the client's DFD's of level 0 and level 1.
+I used the smartdraw web software for creating the DFD's also I linked/connected the levels together by using hyperlinks. After finishing the DFD's we uploaded them into the github.
 
 
 # Week 5
