@@ -1,3 +1,11 @@
+# Week 6
+This week as a group we had to work on the DFD's Sequence diagrams and class diagrams.
+
+I had to work with the DFD's together with alesio.
+My job was to create the Admin's and the client's DFD's.
+I used the smartdraw web software for creating the DFD's. After finishing the DFD's we uploaded them into the github.
+
+
 # Week 5
 This week as a group we had to work on the prototype, State Diagrams and Swim Lanes Diagrams.
 
