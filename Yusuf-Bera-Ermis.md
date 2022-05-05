@@ -1,3 +1,6 @@
+# Week 5
+This week we worked with Ymer on swimlane diagrams. We constructed the swimlane diagrams for the  whole system. I worked on the registration, posting, and cancelling swimlanes while Ymer worked on the others. Then, we did research to see if there was anything we could optimize on swimlane diagrams.
+
 # Week 4
 This week our group decided to work on Functional Requirements, Non Functional Requirements and Use Case Table.
 
