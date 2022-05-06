@@ -1,9 +1,20 @@
 # Week 5
+This week our group decided to work on Data Flow Diagrams, Sequence Diagrams, Class Diagrams and developing further the Activity Diagrams.
+
+Alban and I were assigned to do the Data Flow Diagrams of our Traveling Agency Management System. To simplify our work, we decided to divide it. I took the Data Flow Diagrams of the Agency, meanwhile Alban did the User and the Admin Data Flow Diagrams.
+
+To design the diagrams, I used draw.io. This week we have to do levels 0, I did those based on the Use Cases completed in the weeks before.
+
+Our work can be found on https://github.com/meginako/TravelAgency/tree/main/Diagrams/DFD/Level%200
+
+***
+
+# Week 5
 This week our group decided to work on State Diagrams, Swim Lanes Diagrams and developing further the Prototype.
 
-Alban, Endi and I were assigned to do the State Diagrams of our Traveling Agency Management System. To simplify our work, we decided to divide it. I took the State Diagrams of the user, meanwhile Alban and Endi did the Angecty and the Admin State Diagrams.
+Alban, Endi and I were assigned to do the State Diagrams of our Traveling Agency Management System. To simplify our work, we decided to divide it. I took the State Diagrams of the user, meanwhile Alban and Endi did the Agency and the Admin State Diagrams.
 
-To design the diagrams, I used an draw.io. For each state I defined the entry, do-es and exits, each referring to an operation done by the user.
+To design the diagrams, I used draw.io. For each state I defined the entry, do-es and exits, each referring to an operation done by the user.
 
 Our work can be found on https://github.com/meginako/TravelAgency/tree/main/Diagrams/State%20Diagrams
 
