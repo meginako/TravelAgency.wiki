@@ -1,3 +1,11 @@
+#Week 6
+
+This week the main duty of the team were the DFD Diagrams, Sequence Diagrams and Class Diagram. For week 6 I had to work on the first draft of the Class Diagram.
+
+Class Diagram is a type of static structure diagram that describes the structure of a system by showing the system's classes, their attributes, operations, and the relationships among objects. This draft has an important role because it helps the team know beforehand what we need to be working on. In the following weeks the class diagram can change.
+
+For the diagram I decided to use smartdraw.com
+
 # Week 5
 This week we had to work for the state diagrams, swimlane diagrams and the prototype. After discussing with each other we divided the workload.
 
