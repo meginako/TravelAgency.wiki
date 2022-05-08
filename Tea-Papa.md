@@ -1,4 +1,4 @@
-#Week 6
+# Week 6
 
 This week the main duty of the team were the DFD Diagrams, Sequence Diagrams and Class Diagram. For week 6 I had to work on the first draft of the Class Diagram.
 
