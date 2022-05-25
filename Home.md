@@ -1,6 +1,8 @@
 # Week 8
 On the eighth week of software engineering project we discussed about the overall plan of second half period of the project. It was decided that we would mainly focus on the coding part while if there is a need to modify the documentation one or two team members depending on the case would work on that.
 
+The hosting platform for our platform was decided to be 000webhost, since every team member found it easy to work on and found easy especially the managing of the website by many team memebers.
+
 `Database`
 
 More concretely this week we focused on creating the main part of the database. This task was performed by `Alban and Endi`. They created the database based on the ERD and relational schemes we had previously made. The aim for this week was to create around 90% of all tables that the platform needs to work on. Alban and Endi created almost the whole database on this week.
