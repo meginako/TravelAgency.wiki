@@ -1,3 +1,13 @@
+# Week 8
+The eighth week of the software project, I divided again the work among the group members and specified what each member needed to do. Three main tasks were the aim for this week. Firstly the creation of database, structure of the frontend and collaboration diagram. The way how the work is divided is found on the home page of week 8.
+
+Personally, I worked together with Tea to create the structure of the frontend. We explored some ways to directly export the prototype to HTML/CSS code from FIGMA but it was not supported so we handled this in another way. We used a middle platform called Proto.io in order to export our FIGMA prototype to proto and from proto to html/css. A good part of the structure did end up well, while the other part which was not exported that nice, required some further work from us. 
+
+We also decided to host our platform in 000webhost since it was easier to be managed by a group of people. I suggested this and other team members agreed after they tried it.
+***
+# Week 7
+This week was midterms week and therefore we did make any further progress on the project
+***
 # Week 6
 During this sixth week the main goal for me as a leader was to make sure every group member understood the assigned task (task assignation can be found on week 6 of home wikis). I kept a continuous communication with others and how their tasks were going. My individual work for this week was to enhance the activity diagrams that other team members had prepared so they would be more full and complete. I performed some divisions on them like simplifying an activity diagram by creating one or more. This helped the whole team to design everything based on activity diagrams in a clearer way. I created the GitHub repositories for other team members to upload their work.
 
