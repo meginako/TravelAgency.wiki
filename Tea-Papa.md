@@ -1,3 +1,15 @@
+# Week 8
+
+For this week I had to work with Megi to create the Frontend. The frontend is really important as it is what the user will see when they first use the software. We were based on the prototype done some weeks before. Because for the prototype we decided to use Figma.com, we tried generating the HTML/CSS from it but with no results.
+
+We decided to use the platform Proto.io in order to help us with the creation of the HTML/CSS file. A good part of the structure was created nicely, while there were other parts that could not be exported and required some further work from us. 
+
+It was also decided that we are going to host our platform in 000webhost since it was easier to be managed by a group of people.
+
+# Week 7
+
+During this week we had our Midterm exams so no progress was made. 
+
 # Week 6
 
 This week the main duty of the team were the DFD Diagrams, Sequence Diagrams and Class Diagram. For week 6 I had to work on the first draft of the Class Diagram.
