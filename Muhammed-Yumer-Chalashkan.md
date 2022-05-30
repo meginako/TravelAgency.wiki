@@ -1,6 +1,10 @@
 ***
 # Week 5
 
+We worked with yusuf on diagrams. We determined the requirements of the diagrams. We made arrangements on the admin diagrams. Then we tried to find logical connections between agency and admin. and we built this system in general terms. but still in prototype stage.
+***
+# Week 5
+
 This week we worked with yusuf on swimlane diagrams. We drew the swimlane diagram of the whole system and drew it one by one. I have completed the manager, registerar and administration sections in admin. The client/agency part is also linked to the admin part. I made certain connections. Then, together with Yusuf, we did research to see if there was anything we could optimize on swimlane diagrams.
 ***
 # Week 4
