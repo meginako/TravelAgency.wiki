@@ -1,4 +1,8 @@
 ***
+# Week 7
+
+Since this week is midterm week, we could not work on the project.
+***
 # Week 6
 
 We worked with yusuf on diagrams. We determined the requirements of the diagrams. We made arrangements on the admin diagrams. Then we tried to find logical connections between agency and admin. and we built this system in general terms. but still in prototype stage.
