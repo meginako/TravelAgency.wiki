@@ -1,3 +1,10 @@
+# Week 9
+
+On this week, firstly, I checked the work of all my team members and how everything was going. Then based on the work progress I switched some things up such as assigning new works to team members. More explanation on this topic can be found on week 9 home page wiki.
+
+Individually this week I had to check all the diagrams and update them if there were any problems or mismatches that could affect the quality of the project. After checking and updating the diagrams, I updated the requirements document by including all the diagrams that we had created up until now. 
+
+***
 # Week 8
 The eighth week of the software project, I divided again the work among the group members and specified what each member needed to do. Three main tasks were the aim for this week. Firstly the creation of database, structure of the frontend and collaboration diagram. The way how the work is divided is found on the home page of week 8.
 
