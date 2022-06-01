@@ -1,7 +1,12 @@
+# Week 9
+The ninth week of this projects is mostly the continuation of the works we had previously assigned on week 8. After the creation of database, we had to proceed with the creation of the backend structure in PHP. Alban and Endi were assigned to again to create the basic classes and functionalities on PHP such as login and searching based on filters. The frontend from the previous had further work to be done so more people were decided to work on frontend for this week. Tea, Alesio, Yusuf and Omer shared the work among each other for different system users. 
+
+During this week we also decided to update the requirements document and diagrams in order to make them as clear as possible and also fix possible problems or mismatching on them. Megi was assigned to work on this part since the leader needed to give the last polish to the diagrams and as well as connect the whole work together. 
+***
 # Week 8
 On the eighth week of software engineering project we discussed about the overall plan of second half period of the project. It was decided that we would mainly focus on the coding part while if there is a need to modify the documentation one or two team members depending on the case would work on that.
 
-The hosting platform for our platform was decided to be 000webhost, since every team member found it easy to work on and found easy especially the managing of the website by many team memebers.
+The hosting platform for our platform was decided to be 000webhost, since every team member found it easy to work on and found easy especially the managing of the website by many team members.
 
 `Database`
 
@@ -39,7 +44,7 @@ Endi worked on the sequence diagrams and to make the diagrams as clear as possib
 
 Tea worked on the class diagram. This is the first draft of this diagram since it will be updated while we will code in the following weeks. The first draft is very crucial because it is like a preplan while codding so we know beforehand what we need to work on. Having a clear idea on what you are going to do is the best way to start working on something.
 
-Yusuf and Muhamed were assign just to take a look on activity diagrams and swim lanes if they needed any improvements. They stated what it could possibly be enhanced and I (Megi) made the improvments.
+Yusuf and Muhamed were assign just to take a look on activity diagrams and swim lanes if they needed any improvements. They stated what it could possibly be enhanced and I (Megi) made the improvements.
 
 
 ***
@@ -85,7 +90,7 @@ The fourth week of the project was spent preparing the requirements document for
 
 When everyone finished their work, they had to delivered it to the leader so I could join them to the first draft of requirements of our software. 
 
-Since we had to fix the activity diagrams, Tea took the responsibility to recreate them to better describe the idea of our software. Then she uploaded them directly to our github repository.
+Since we had to fix the activity diagrams, Tea took the responsibility to recreate them to better describe the idea of our software. Then she uploaded them directly to our GitHub repository.
 
 
 ***
