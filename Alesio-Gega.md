@@ -1,9 +1,20 @@
+# Week 8
+This week our group decided to work on the Database, Collaboration Diagrams and start on the Front end.
+
+I was assigned to do the Collaboration Diagrams of our Traveling Agency Management System.
+
+To design the diagrams, I used draw.io. I did the diagrams based on the ones we worked on the weeks before.
+
+My work can be found on https://github.com/meginako/TravelAgency/tree/main/Diagrams/Collaboration%20Diagrams
+
+***
+
 # Week 7
 This week was midterms week and therefore we did make any further progress on the project
 
 ***
 
-# Week 5
+# Week 6
 This week our group decided to work on Data Flow Diagrams, Sequence Diagrams, Class Diagrams and developing further the Activity Diagrams.
 
 Alban and I were assigned to do the Data Flow Diagrams of our Traveling Agency Management System. To simplify our work, we decided to divide it. I took the Data Flow Diagrams of the Agency, meanwhile Alban did the User and the Admin Data Flow Diagrams.
