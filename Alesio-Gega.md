@@ -1,3 +1,8 @@
+# Week 7
+This week was midterms week and therefore we did make any further progress on the project
+
+***
+
 # Week 5
 This week our group decided to work on Data Flow Diagrams, Sequence Diagrams, Class Diagrams and developing further the Activity Diagrams.
 
