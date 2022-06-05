@@ -1,9 +1,9 @@
 
-#Week 8
+# Week 8
 
 Another focus point for this week was the collaboration diagram. Alesio me and Mohamed did work together to structure the diagram of this week. Firstly we learned about the collaboration diagrams and then built the one for our platform.The work was challenging at first until we got the logic 
 
-#Week 7
+# Week 7
 This week we had our miidterms.
 #Week 6
 This week me and Muhamed were assign just to take a look on activity diagrams and swim lanes if they needed any improvements. We checked what could we possibly be enhance and Megi made the improvements.
