@@ -1,3 +1,14 @@
+
+#Week 8
+
+Another focus point for this week was the collaboration diagram. Alesio me and Mohamed did work together to structure the diagram of this week. Firstly we learned about the collaboration diagrams and then built the one for our platform.The work was challenging at first until we got the logic 
+
+#Week 7
+This week we had our miidterms.
+#Week 6
+This week me and Muhamed were assign just to take a look on activity diagrams and swim lanes if they needed any improvements. We checked what could we possibly be enhance and Megi made the improvements.
+
+
 # Week 5
 This week we worked with Ymer on swimlane diagrams. We constructed the swimlane diagrams for the  whole system. I worked on the registration, posting, and cancelling swimlanes while Ymer worked on the others. Then, we did research to see if there was anything we could optimize on swimlane diagrams.
 
