@@ -1,3 +1,24 @@
+# Week 9
+As we are approaching the final steps of our project, this week’s tasks were mostly in front-end and back-end. I had to work along with Alban in the back-end section. We were assigned to write code in PHP about the basic classes and functionalities of our system, such as: login, searching, filtering, etc. 
+
+To write the code I used Visual Studio Code with some extensions for better usability.
+
+# Week 8
+This week the group leader divided tasks about the final implementation of travel agency system: the front-end, back-end and database. I had to work with Alban in the database section. 
+
+My main tasks were: 
+* Refining and editing the prototype diagrams of the entity relations and relational schemas
+* Writing the SQL script for the database creation in the system.
+
+
+To remodel the prototype diagrams, we used ERD+ online editor at https://erdplus.com/ .
+For the SQL part, we tried to write the code by referencing each entity and attribute in the diagrams and schemas.
+
+We also decided that we are going to host our platform in 000webhost since it was easier to be managed.
+
+# Week 7
+This week we had Miderms so no progress or new work was made/delivered.
+
 # Week 6
 As we are approaching to building the website, we still have some **diagrams** to design. This week the group leader collaboratively assigned new tasks for everyone. I had to design **sequence diagrams** for every user role in the platform, such as:
 * Admin of the system; 
