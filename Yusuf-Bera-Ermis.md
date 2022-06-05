@@ -1,10 +1,11 @@
-
+# Week 9
+In this week we continued with our last weeks tasks and distributed the tasks of this week.We are working on different user systems.
 # Week 8
 
 Another focus point for this week was the collaboration diagram. Alesio me and Mohamed did work together to structure the diagram of this week. Firstly we learned about the collaboration diagrams and then built the one for our platform.The work was challenging at first until we got the logic 
 
 # Week 7
-This week we had our miidterms.
+This week we had our midterms.
 #Week 6
 This week me and Muhamed were assign just to take a look on activity diagrams and swim lanes if they needed any improvements. We checked what could we possibly be enhance and Megi made the improvements.
 
