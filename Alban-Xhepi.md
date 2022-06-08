@@ -1,3 +1,16 @@
+
+# Week 8
+This week we had to work with the frontend and the database. Me together with Endi Qose had to work with the database.
+
+Our Main tasks were to :
+
+ 1) Refining and editing the prototype diagrams of the entity relations and relational schemas
+
+
+2)Writing the SQL script for the database creation in the system.
+
+
+We used ERD+ online editor for remodeling the prototype diagrams. 
 # Week 7
 This week we had Miderms so no progress or new work was made/delivered.
 
