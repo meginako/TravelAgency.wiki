@@ -7,7 +7,7 @@ Our Main tasks were to :
  1) Refining and editing the prototype diagrams of the entity relations and relational schemas
 
 
-2)Writing the SQL script for the database creation in the system.
+ 2) Writing the SQL script for the database creation in the system.
 
 
 We used ERD+ online editor for remodeling the prototype diagrams. 
