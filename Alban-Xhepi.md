@@ -1,3 +1,6 @@
+# Week 7
+This week we had Miderms so no progress or new work was made/delivered.
+
 # Week 6
 This week as a group we had to work on the DFD's Sequence diagrams and class diagrams.
 
