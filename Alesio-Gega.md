@@ -1,3 +1,12 @@
+# Week 9
+This week at the meeting  we discussed the tasks for the front-end and back-end teams.
+
+I was assigned in Front End part of our Management System with Tea, Yusuf and Omer. 
+
+I personally had to deal with the Agency part. 
+
+***
+
 # Week 8
 This week our group decided to work on the Database, Collaboration Diagrams and start on the Front end.
 
