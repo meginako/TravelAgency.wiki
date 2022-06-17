@@ -1,3 +1,9 @@
+# Week 11
+This week I helped refining the State Diagrams and the Collaboration Diagrams of our Management System. 
+
+# Week 10
+This week I helped refining the Use Case diagrams and the DFD of our Management System. 
+
 # Week 9
 This week at the meeting  we discussed the tasks for the front-end and back-end teams.
 
