@@ -1,3 +1,17 @@
+# Week 11
+This was the final week of the project. My final task was to review and refine the sequence diagrams of the system. 
+
+I also worked with Alesio to refine the collaboration diagrams. We used draw.io online editing software for the diagrams at https://app.diagrams.net/ . After diagram was ready, I submitted them to the group leader. 
+
+At last, I completed my personal submission file, where I described each member of our group, our leader and my own work. The last remarks about our software will be done during the presentation. 
+
+# Week 10
+This week I had the continuation of the previous week’s task, to implement in code different functionalities for the software and work for the database refinement. 
+
+I worked together with Alban and Megi to write the code for functionalities, such as clients following an agency of their likes. To write the code I used Visual Studio Code. I submitted my part to the group leader for more refinement. 
+
+I also worked with the designing of class diagram, using the online editing software draw.io at https://app.diagrams.net/ . I submitted my work to the group leader. 
+
 # Week 9
 As we are approaching the final steps of our project, this week’s tasks were mostly in front-end and back-end. I had to work along with Alban in the back-end section. We were assigned to write code in PHP about the basic classes and functionalities of our system, such as: login, searching, filtering, etc. 
 
