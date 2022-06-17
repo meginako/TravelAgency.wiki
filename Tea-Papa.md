@@ -1,3 +1,15 @@
+# Week 10
+
+As for week 10 the majority of the work I had to do was related to the documentation. I had to rework some of the existing diagrams.
+
+I had to redo some of the swimlanes. Some of them had to be reworked from the beginning and some had to be decided into different swimlanes. All of the swimlanes were uploaded on the github.
+
+# Week 9
+
+Week 9 was mostly the continuation of works done in the previous week. For this week again I had to work with the Frontend of the project. Together with Alesio, Yusuf and Muhammed we were able to finish all of it.
+
+We uploaded a version of the Frontend in the github. The Frontend consists of all the HTML for all the pages in the project as well as the CSS used to make the website more presentable.
+
 # Week 8
 
 For this week I had to work with Megi to create the Frontend. The frontend is really important as it is what the user will see when they first use the software. We were based on the prototype done some weeks before. Because for the prototype we decided to use Figma.com, we tried generating the HTML/CSS from it but with no results.
