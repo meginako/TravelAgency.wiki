@@ -1,3 +1,21 @@
+# Week 11
+The final week of the project is the week where every work was reviewed and updated with the final changes.
+After I assigned everyone with the work of this week, which can be found on the home page of wiki 11.
+
+Individually, on the final week I took part into the backend development where I helped with the client and platform admin user functionalities.
+
+Also I finished the project management diagrams such as gantt chart and activity network diagrams. 
+Then I helped Tea with the final documentation and materials for the final submission of the project.
+
+***
+
+# Week 10
+
+The second to last week of the software engineering project was very cruical to the finalization of our idea. Firstly I assigned the work to every team member according to the division found on home page, wiki 10. 
+
+Personally this week I took care of component and deployment diagrams which I made sure that they were up to date. Then I checked the work of every team member in order to prevent any mismatch of information and assure the quality of the diagrams.
+***
+
 # Week 9
 
 On this week, firstly, I checked the work of all my team members and how everything was going. Then based on the work progress I switched some things up such as assigning new works to team members. More explanation on this topic can be found on week 9 home page wiki.
