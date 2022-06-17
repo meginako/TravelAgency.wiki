@@ -1,5 +1,5 @@
 # Week 9
-This week we had to work further more with the frontend and the backend. Me and Endi were responsible for the backend part. We were assigned to write code in PHP about the basic classes and functionalities of our system, such as: login, searching, etc.
+This week we had to work further more with the frontend and the backend. Me and Endi were responsible for the backend part. We were assigned to write code in PHP about the basic classes and functionalities of our system, such as: login, register, creating users, createing all users functioins, searching, etc.
 We used Visual Studio Code for writing the code.
 
 
