@@ -1,10 +1,15 @@
 # Week 11
 The final week of the project, required us to finish with the coding part while always paying attention to the refinement of the requirements document and diagrams.
+
 Alban and Megi finished the coding. Alban was focused on the agency, manager and marketing users, while megi was focused on client and platform admin user.
 Megi also worked on the project management diagrams such as Gantt chart and activity network.
+
 Endi this week helped with the refinement of diagrams, specifically the sequence diagrams.
+
 Alesio refined the DFD diagrams and together with Endi refined the collaboration diagrams.
+
 Tea continued her work on the swimlane diagrams as well as took care of the requirements document so it could be as updated and possible. Megi also helped Tea with this task.
+
 Yusuf and Muhamed reviewed our work of the ninth week and did some testing to the coding. Yusuf tested the agency, manager and marketing users while Muhamed tested the client and platform admin.
 The testing was done to see if the features on the requirements document were fullfilled.
 ***
