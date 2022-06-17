@@ -1,3 +1,27 @@
+# Week 11
+The final week of the project, required us to finish with the coding part while always paying attention to the refinement of the requirements document and diagrams.
+Alban and Megi finished the coding. Alban was focused on the agency, manager and marketing users, while megi was focused on client and platform admin user.
+Megi also worked on the project management diagrams such as Gantt chart and activity network.
+Endi this week helped with the refinement of diagrams, specifically the sequence diagrams.
+Alesio refined the DFD diagrams and together with Endi refined the collaboration diagrams.
+Tea continued her work on the swimlane diagrams as well as took care of the requirements document so it could be as updated and possible. Megi also helped Tea with this task.
+Yusuf and Muhamed reviewed our work of the ninth week and did some testing to the coding. Yusuf tested the agency, manager and marketing users while Muhamed tested the client and platform admin.
+The testing was done to see if the features on the requirements document were fullfilled.
+***
+# Week 10
+The tenth week of the software engineering project was spent mostly by continuing to further implement the requirements of the platform through coding and a check on every diagram we had previously done. 
+
+Alban, Endi and Megi worked on the remainder of functionalities that needed to be added into the software product such as following and unfollowing feature. During this week we also fully defined the database that needed to further changes, and then refined it.
+We also added the structural diagrams.
+Alban did the class diagram,
+Endi worked on the object diagram
+Megi worked on the component and deployment diagram.
+
+
+On the other part, Alesio, Tea, Yusuf and Muhamed reviewed the diagrams. Yusuf and Muhamed reviewed the use case and abd activity diagrams. Tea reviewd and refined the swimlane diagrams and Alesio reviewd the collaboration diagrams.
+
+
+***
 # Week 9
 The ninth week of this projects is mostly the continuation of the works we had previously assigned on week 8. After the creation of database, we had to proceed with the creation of the backend structure in PHP. Alban and Endi were assigned to again to create the basic classes and functionalities on PHP such as login and searching based on filters. The frontend from the previous had further work to be done so more people were decided to work on frontend for this week. Tea, Alesio, Yusuf and Omer shared the work among each other for different system users. 
 
