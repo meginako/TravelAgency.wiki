@@ -1,3 +1,11 @@
+# Week 11
+This was the final week of the project. My final task was to finish the coding part together with Megi.
+
+I was focused on the agency, manager and marketing users, while megi was focused on client and platform admin user.After finishing the coding part I set the software online in our university server account(stud-proj.epoka.edu.al/~axhepi19).
+
+
+At last, I completed my personal submission file, where I described each member of our group, our leader and my own work. The last remarks about our software will be done during the presentation.
+
 # Week 10
 
 This week I had the continuation of the previous week’s task, to implement in code different functionalities for the software and work for the database refinement.
