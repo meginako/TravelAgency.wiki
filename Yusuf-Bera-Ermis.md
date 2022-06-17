@@ -1,5 +1,15 @@
+# Week 11
+The final week of the project, required us to finish with the coding part while always paying attention to the refinement of the requirements document and diagrams.Changed some diagrams and polished everything.
+I  tested the agency, manager and marketing users.
+
+# Week 10
+The tenth week of the software engineering project we  mostly contued to further implement the requirements of the platform through coding and a check on every diagram we had previously done.I checked the diagrams and aded some usecases.Also wrote what all the functions do on usecases.
+
 # Week 9
 In this week we continued with our last weeks tasks and distributed the tasks of this week.We are working on different user systems.
+Tea, Alesio, me and Omer shared the work among each other for different system users.
+
+During this week we also decided to update the requirements document and diagrams in order to make them as clear and readible as possible and also fix possible problems or mismatching on them. Megi(our group leader) was assigned to work on this part since the leader needed to give the last polish to the diagrams and as well as connect the whole work together.
 # Week 8
 
 Another focus point for this week was the collaboration diagram. Alesio me and Mohamed did work together to structure the diagram of this week. Firstly we learned about the collaboration diagrams and then built the one for our platform.The work was challenging at first until we got the logic 
