@@ -1,3 +1,16 @@
+# Week 10
+
+This week I had the continuation of the previous week’s task, to implement in code different functionalities for the software and work for the database refinement.
+
+
+I worked together with Endi and Megi to write the code for functionalities, such as clients following an agency of their likes, showing all trasaction to an agency and to the Admin of the system, etc. To write the code I used Visual Studio Code. I submitted my part to the group leader for more refinement.
+
+
+I also worked with the designing of class diagram and Object Diagram, using the online editing software draw.io at https://app.diagrams.net/ . I submitted my work to the group leader.
+
+
+
+
 # Week 9
 This week we had to work further more with the frontend and the backend. Me and Endi were responsible for the backend part. We were assigned to write code in PHP about the basic classes and functionalities of our system, such as: login, register, creating users, createing all users functioins, searching, etc.
 We used Visual Studio Code for writing the code.
