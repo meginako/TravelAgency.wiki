@@ -1,3 +1,7 @@
+# Week 11
+
+For the final week of the project my main job were revising the previous diagrams. I finished all the swim lane diagrams. I also helped Megi with the requirements document. 
+
 # Week 10
 
 As for week 10 the majority of the work I had to do was related to the documentation. I had to rework some of the existing diagrams.
